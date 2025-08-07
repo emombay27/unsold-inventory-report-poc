@@ -1,0 +1,40 @@
+{
+  "name": "gmail-attachment-file-parser-poc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "build/app.js",
+  "scripts": {
+    "start": "tsc && npm run start-app",
+    "start-app": "node -r dotenv-flow/config build/app.js",
+    "start-nodemon": "nodemon --exec \"npm run start-app\"",
+    "watch": "tsc-watch --onSuccess \"npm run start-nodemon\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Emil M",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/js-base64": "^2.3.1",
+    "@types/koa": "^2.0.49",
+    "@types/koa-router": "^7.0.42",
+    "@types/node": "^12.6.8",
+    "install": "^0.13.0",
+    "nodemon": "^1.19.1",
+    "tsc-watch": "^2.2.1",
+    "tslint": "^5.18.0",
+    "typescript": "^3.5.3"
+  },
+  "dependencies": {
+    "arangodb-error-codes": "^1.0.10",
+    "arangojs": "^6.10.0",
+    "csvtojson": "^2.0.10",
+    "dotenv-flow": "^3.0.0",
+    "excel-as-json": "^2.0.2",
+    "googleapis": "^39.2.0",
+    "js-base64": "^2.5.1",
+    "koa": "^2.7.0",
+    "koa-router": "^7.4.0",
+    "moment": "^2.24.0",
+    "readline": "^1.3.0",
+    "xlsx": "^0.15.0"
+  }
+}
